@@ -14,7 +14,8 @@ Example: `git checkout -b user-story/9/create_upload_button`
 wait for the interface shows up, then
 1. click on files under "Unstaged Changes" that you want to commit
    - you should see the files you intend to commit under "Staged Changes (Will Commit)"
-2. write commit message in the following format: "implement [task description] from user story #[issue_num]"
+2. write commit message
+   - use the format: "Implement [task description] from user story #[issue_num]"
    - Example: "Implementing upload button from user story #9"
 3. press "commit" button and wait for interface to close
 
